@@ -1,3 +1,5 @@
+
+
 # CQUThesis_2024
 # 此仓库基于CQUThesis，免费开放，谨慎使用，对毕业造成任何影响，本人不负任何责任！
 重庆大学毕业论文Latex模板（修改版）
@@ -14,7 +16,7 @@
 1. https://github.com/nanmu42/CQUThesis.git
 2. https://github.com/neardws/My-Doctoral-Dissertation
 
-感谢重庆大学Tex组以及neardws师兄
+感谢重庆大学TeX组以及neardws师兄
 
 ## 一些更改内容：
 1. 修改目录、图表目录点线连接
